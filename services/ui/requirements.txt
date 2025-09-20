@@ -1,0 +1,33 @@
+# ============================================================================
+# OMEGA UI REQUIREMENTS
+# ============================================================================
+
+# Core Streamlit Framework
+streamlit==1.28.1
+streamlit-option-menu==0.3.6
+streamlit-aggrid==0.3.4.post3
+
+# HTTP Client
+httpx>=0.24.0,<1.0.0
+requests>=2.31.0
+
+# Data Processing & Visualization
+pandas>=2.0.0
+plotly>=5.17.0
+altair>=5.1.0
+
+# UI Components
+streamlit-chat==0.1.1
+streamlit-elements==0.1.0
+streamlit-card==0.0.5
+
+# Utilities
+python-dotenv==1.0.0
+pydantic>=2.5.0
+
+# Authentication (if needed)
+streamlit-authenticator==0.2.3
+
+# Development
+pytest==7.4.3
+black==23.11.0
